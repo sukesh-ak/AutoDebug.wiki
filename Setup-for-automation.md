@@ -4,8 +4,8 @@ Windbg or Debugging Tools for Windows is a multipurpose debugger for the Microso
 ### What are the core components of Windbg?
 Windbg package contains a lot of functionality but at its core are few DLL's listed below
 * dbgeng.dll (core debugger interfaces)
-* dbghelp.dll (extended commands)
-* symsrv.dll (symbols loading)
+* dbghelp.dll (helper functions)
+* symsrv.dll (symbol loading)
 * srcsrv.dll (source loading)
 
 ### How do the above files get utilized?
