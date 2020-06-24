@@ -5,11 +5,11 @@ Let us try some advanced use case scenarios
 // Create Debugger instance and call Execute for any Windbg Command
 using (DbgEngine dbg = new DbgEngine(DumpFileName))
 {
-	Console.WriteLine(dbg.Execute(".time"));
-	Console.WriteLine(dbg.Execute(".sympath"));
-	Console.WriteLine(dbg.Execute(@".extpath+ [c:\path-to-windbg-extensions]"));
-	Console.WriteLine(dbg.Execute(".load [extension-name]"));
-	Console.WriteLine(dbg.Execute("![extension-command]"));
+ Console.WriteLine(dbg.Execute(".time"));
+ Console.WriteLine(dbg.Execute(".sympath"));
+ Console.WriteLine(dbg.Execute(@".extpath+ [c:\path-to-windbg-extensions]"));
+ Console.WriteLine(dbg.Execute(".load [extension-name]"));
+ Console.WriteLine(dbg.Execute("![extension-command]"));
 }
 ```
 
