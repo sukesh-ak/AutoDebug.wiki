@@ -1,1 +1,19 @@
-Query CLR Runtime
+### Query CLR Runtime using ClrMD API
+
+DbgEngine class exposes a propery called DataTargetInstance which is of type DataTarget.  
+You can use this property to access ClrMD API hierarchy. 
+
+I have also added few functions which demonstrates how to use ClrMD v2 API.  
+Check the source in [ClrDebugger.cs](https://github.com/sukesh-ak/AutoDebug/blob/master/AutoDebug/ClrDebugger.cs) source file
+
+```c#
+/// Create Debugger instance and call Execute any Windbg Command
+using (DbgEngine dbg = new DbgEngine(DumpFileName))
+{
+    /// Sample ClrMD v2 snippets to mimic SOS Windbg extension commands
+    /// Check the sample code in ClrDebugger.cs file
+    dbg.ClrDacInfo();
+    dbg.DumpHeap(StatsOnly : false);
+    dbg.DumpModules();
+}
+```
