@@ -1,6 +1,6 @@
 ### Query CLR Runtime using ClrMD API
 
-DbgEngine class exposes a propery called DataTargetInstance which is of type DataTarget.  
+DbgEngine class exposes a propery called DataTargetInstance which is of type DataTarget from ClrMD v2.  
 You can use this property to access ClrMD API hierarchy. 
 
 I have also added few functions which demonstrates how to use ClrMD v2 API.  
