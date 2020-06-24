@@ -12,6 +12,6 @@ Windbg package contains a lot of functionality but at its core are few DLL's lis
 When you write an application using dbgeng, by default the above dll's are loaded from Windows system folder. But these files are not updated often and that becomes a challenge if you are planning to write an application dbgeng as debugger engine.
 
 ### How to get updated debugger components?
-The updated component dll's mentioned above are available through frequently (relatively speaking) updated in Debugging for Windows Tools packages. In order to use the updated components, copy the above 4 dll's to your location application/executable folder.
+The updated component dll's mentioned above are available through frequently (relatively speaking) updated in Debugging for Windows Tools packages. In order to use the updated components, **copy the above 4 dll's to your local application/executable folder**.
 
 > Keep in mind, debugger components are NOT architecture agnostic. So make sure the files match the process (or system) architecture you are debugging.
