@@ -1,4 +1,6 @@
-Let us try some advanced use case scenarios
+Let us try some advanced use case scenarios. You need extra files for these windbg commands to work 
+
+Read about it here > [Setup for automation](https://github.com/sukesh-ak/AutoDebug/wiki/Setup-for-automation)
 
 ### Usage
 ```c#
@@ -13,6 +15,6 @@ using (DbgEngine dbg = new DbgEngine(DumpFileName))
 }
 ```
 
-> Practical usage of the AutoDebug to make sure output is stored in a file
+> Practical usage of AutoDebug would be to redirect output to a text file
 
 C:\AutoDebug>**autodebug [memory-dump-file-name] > result.txt**
