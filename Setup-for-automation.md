@@ -15,3 +15,6 @@ When you write an application using dbgeng, by default the above dll's are loade
 The updated component dll's mentioned above are available through frequently (relatively speaking) updated in Debugging for Windows Tools packages. In order to use the updated components, **copy the above 4 dll's to your local application/executable folder**.
 
 > Keep in mind, debugger components are NOT architecture agnostic. So make sure the files match the process (or system) architecture you are debugging.
+
+### Can I re-distribute these components as part of my application?
+Here is the legal [documentation](https://docs.microsoft.com/en-us/legal/windows-sdk/redist) for it
