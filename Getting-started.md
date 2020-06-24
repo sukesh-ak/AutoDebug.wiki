@@ -1,6 +1,6 @@
 Let us see a simple use case first.
 
-* Below we are just creating the debugger instance passing memory dump file name.
+* We create a debugger instance passing memory dump file name.
 * Then calling Execute method by passing a Windbg command
 * The Execute method returns the command results
 * We are just printing the returned string on console
