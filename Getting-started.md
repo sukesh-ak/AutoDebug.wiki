@@ -1,3 +1,10 @@
+Let us see a simple use case first.
+
+* Below we are just creating the debugger instance passing memory dump file name.
+* Then calling Execute method by passing a Windbg command
+* The Execute method returns the command results
+* We are just printing the returned string on console
+
 ### Usage
 ```c#
 // Create Debugger instance and call Execute for any Windbg Command
@@ -35,14 +42,3 @@ using (DbgEngine dbg = new DbgEngine(DumpFileName))
 
 	Symbol search path is: srv*
 	Expanded Symbol search path is: cache *; SRV* https://msdl.microsoft.com/download/symbols
-
-**Command list file**
-> Create a text file in the application local folder > commandlist.txt
-
-_Sample commandlist.txt file content below, one command per line_
-
-	.time
-	.sympath
-	~
-	~*kb 100
-	.dumpdebug
