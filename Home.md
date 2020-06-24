@@ -1,6 +1,4 @@
-Welcome to the AutoDebug wiki!
-
-# AutoDebug
+# Welcome to AutoDebug!
 Simple Automated Debugger to run Windbg native commands and also query .NET CLR Runtime data
 
 ### Overview
