@@ -1,4 +1,4 @@
-# My menu
+# Content
 * [Home][home]
 * [Getting started][gettingstarted]
 * [Setup for automation][settingup]
