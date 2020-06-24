@@ -3,7 +3,8 @@ There is an easier way to automate the list of commands executed using a Command
 **Command list file**
 > Create a text file in the application local folder > commandlist.txt
 
-_Sample commandlist.txt file content below, one command per line_
+_Sample file content below, one command per line_
+
 	.time
 	.sympath
 	~
