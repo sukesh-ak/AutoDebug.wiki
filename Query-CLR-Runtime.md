@@ -17,3 +17,6 @@ using (DbgEngine dbg = new DbgEngine(DumpFileName))
     dbg.DumpModules();
 }
 ```
+
+### ClrDacInfo code
+<script src="https://gist.github.com/sukesh-ak/c3177ab6c83c05401113b7a60d60a618.js"></script>
