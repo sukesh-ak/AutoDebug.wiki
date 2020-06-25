@@ -1,1 +1,1 @@
-Learn more @ [https://sukesh.me](https://sukesh.me)
+Learn more about other projects @ [https://sukesh.me](https://sukesh.me)
