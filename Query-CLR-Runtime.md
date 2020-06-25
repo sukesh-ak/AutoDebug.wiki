@@ -18,4 +18,4 @@ using (DbgEngine dbg = new DbgEngine(DumpFileName))
 }
 ```
 
-[Code for ClrDacInfo function](https://gist.github.com/sukesh-ak/c3177ab6c83c05401113b7a60d60a618)
+[Code for ClrDacInfo function](https://github.com/sukesh-ak/AutoDebug/blob/a1f6bec1183603bb66a0dae5b70696e20c2df2a9/AutoDebug/ClrDebugger.cs#L12)
