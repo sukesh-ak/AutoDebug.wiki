@@ -18,5 +18,6 @@ using (DbgEngine dbg = new DbgEngine(DumpFileName))
 }
 ```
 
-Code for [ClrDacInfo function](https://github.com/sukesh-ak/AutoDebug/blob/a1f6bec1183603bb66a0dae5b70696e20c2df2a9/AutoDebug/ClrDebugger.cs#L12)
+Code for [ClrDacInfo function](https://github.com/sukesh-ak/AutoDebug/blob/a1f6bec1183603bb66a0dae5b70696e20c2df2a9/AutoDebug/ClrDebugger.cs#L12)  
 Code for [Dumpheap function](https://github.com/sukesh-ak/AutoDebug/blob/a1f6bec1183603bb66a0dae5b70696e20c2df2a9/AutoDebug/ClrDebugger.cs#L58)
+Code for [DumpModules function](https://github.com/sukesh-ak/AutoDebug/blob/a1f6bec1183603bb66a0dae5b70696e20c2df2a9/AutoDebug/ClrDebugger.cs#L138)
