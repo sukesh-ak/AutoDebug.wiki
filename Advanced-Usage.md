@@ -1,4 +1,5 @@
-Let us try some advanced use case scenarios. You need extra files for these windbg commands to work 
+Let us try some advanced use case scenarios.  
+You need extra files in the local application folder for these windbg commands to work 
 
 Read about it here > [Setup for automation](https://github.com/sukesh-ak/AutoDebug/wiki/Setup-for-automation)
 
