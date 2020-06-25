@@ -17,4 +17,4 @@ The updated component dll's mentioned above are available as part of 'Debugging 
 > Keep in mind, debugger components are NOT architecture agnostic. So make sure the files match the process (or system) architecture you are debugging.
 
 ### Can I re-distribute these components as part of my application?
-Here is the legal [documentation](https://docs.microsoft.com/en-us/legal/windows-sdk/redist) for it
+The answer is YES. Here is the legal [documentation](https://docs.microsoft.com/en-us/legal/windows-sdk/redist) for it
